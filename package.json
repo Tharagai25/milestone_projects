@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "ecommerce_app",
+=======
+  "name": "expenser_tracker",
+>>>>>>> 65dd77e88fd5643b0948da2d52543388d1c1ffb3
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -7,7 +11,10 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^13.5.0",
+<<<<<<< HEAD
     "axios": "^1.22.0",
+=======
+>>>>>>> 65dd77e88fd5643b0948da2d52543388d1c1ffb3
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
